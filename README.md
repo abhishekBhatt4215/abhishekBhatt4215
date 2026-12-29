@@ -8,6 +8,6 @@
 
 ## LeetCode
 
-🏆 195+ Problems Solved
+🏆 200+ Problems Solved
 
 [View my LeetCode Profile](https://leetcode.com/u/Abhibhatt4215/)
